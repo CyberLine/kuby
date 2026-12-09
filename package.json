@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
-    "@tauri-apps/cli": "^2.12.4",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/d3-force": "^3.0.10",
     "@types/node": "^26.6.6",
     "knip": "^6.48.0",
